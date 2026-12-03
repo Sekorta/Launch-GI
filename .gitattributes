@@ -1,0 +1,74 @@
+# Нормализация переводов строк.
+# В репозитории хранится LF, в рабочей копии — вариант для платформы.
+* text=auto
+
+# Windows: cmd.exe и PowerShell (в .ps1 сохранён UTF-8 BOM — его не трогаем).
+*.bat    text eol=crlf
+*.cmd    text eol=crlf
+*.ps1    text eol=crlf
+*.psm1   text eol=crlf
+
+# Linux-контейнеры и кроссплатформенные текстовые файлы.
+*.sh     text eol=lf
+*.py     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.json   text eol=lf
+*.sql    text eol=lf
+*.tmpl   text eol=lf
+*.env    text eol=lf
+*.md     text eol=lf
+*.txt    text eol=lf
+
+# Двоичные файлы: без diff и без преобразования концов строк.
+*.exe     binary
+*.dll     binary
+*.sys     binary
+*.pdb     binary
+*.lib     binary
+*.so      binary
+*.a       binary
+*.o       binary
+*.bin     binary
+*.zip     binary
+*.7z      binary
+*.rar     binary
+*.gz      binary
+*.tar     binary
+*.xz      binary
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.bmp     binary
+*.ico     binary
+*.webp    binary
+*.tga     binary
+*.dds     binary
+*.ttf     binary
+*.otf     binary
+*.wav     binary
+*.mp3     binary
+*.ogg     binary
+*.mp4     binary
+*.usm     binary
+*.bk2     binary
+
+# Unity-ассеты клиента.
+*.assets   binary
+*.resource binary
+*.resS     binary
+*.bundle   binary
+*.unity3d  binary
+*.blk      binary
+
+# Данные сервера (MySQL, Redis, SDK).
+*.db      binary
+*.sqlite  binary
+*.sqlite3 binary
+*.ibd     binary
+*.frm     binary
+*.myd     binary
+*.myi     binary
+*.rdb     binary
+*.dump    binary
