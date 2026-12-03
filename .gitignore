@@ -4,3 +4,8 @@ CBT2-0.7.1/client/*
 CBT2-0.7.1/server/*
 CBT2-0.7.1/logs/*
 CBT2-0.7.1/proxy/__pycache__/*
+
+!CBT2-0.7.1/client/.gitkeep
+!CBT2-0.7.1/server/.gitkeep
+!CBT2-0.7.1/logs/.gitkeep
+!CBT2-0.7.1/proxy/__pycache__/.gitkeep
