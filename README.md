@@ -4,6 +4,6 @@
 
 | Версия | Папка| Ссылка на README |
 | --- | --- | --- |
-| CBT2-0.7.1 | [CBT2-0.7.1](CBT2-0.7.1) | [`README CBT2-0.7.1`](CBT2-0.7.1\README%CBT2-0.7.1.md) |
+| CBT2-0.7.1 | [CBT2-0.7.1](CBT2-0.7.1) | [`README CBT2-0.7.1`](CBT2-0.7.1\README-CBT2-0.7.1.md) |
 
 Все патченные `server` и `client` для каждой версии собраны в торрент файле [`Launch-GI.torrent`](Launch-GI.torrent)
